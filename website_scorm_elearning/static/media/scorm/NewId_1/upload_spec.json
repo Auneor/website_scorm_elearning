@@ -1,0 +1,267 @@
+{
+    "made_files": {
+        "0": {
+            "file_name": "63dbd23c324a1.css",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/assets\/63dbd23c324a1.css",
+            "content_type": "text\/css"
+        },
+        "1": {
+            "file_name": "63dbd23c324a1.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/assets\/63dbd23c324a1.js",
+            "content_type": "application\/javascript"
+        },
+        "2": {
+            "file_name": "637cda57099a7.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57099a7.js",
+            "content_type": "application\/javascript"
+        },
+        "3": {
+            "file_name": "637cda570d2bb.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda570d2bb.js",
+            "content_type": "application\/javascript"
+        },
+        "4": {
+            "file_name": "637cda5710922.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5710922.js",
+            "content_type": "application\/javascript"
+        },
+        "5": {
+            "file_name": "637cda5714018.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5714018.js",
+            "content_type": "application\/javascript"
+        },
+        "6": {
+            "file_name": "637cda5717ef3.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5717ef3.js",
+            "content_type": "application\/javascript"
+        },
+        "7": {
+            "file_name": "637cda571c0ff.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda571c0ff.js",
+            "content_type": "application\/javascript"
+        },
+        "8": {
+            "file_name": "637cda571ee29.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda571ee29.js",
+            "content_type": "application\/javascript"
+        },
+        "9": {
+            "file_name": "637cda5722398.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5722398.js",
+            "content_type": "application\/javascript"
+        },
+        "10": {
+            "file_name": "637cda572451f.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda572451f.js",
+            "content_type": "application\/javascript"
+        },
+        "11": {
+            "file_name": "637cda5726d60.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5726d60.js",
+            "content_type": "application\/javascript"
+        },
+        "12": {
+            "file_name": "637cda5729a8a.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5729a8a.js",
+            "content_type": "application\/javascript"
+        },
+        "13": {
+            "file_name": "637cda572d0ab.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda572d0ab.js",
+            "content_type": "application\/javascript"
+        },
+        "14": {
+            "file_name": "637cda572f9b8.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda572f9b8.js",
+            "content_type": "application\/javascript"
+        },
+        "15": {
+            "file_name": "637cda5732b14.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5732b14.js",
+            "content_type": "application\/javascript"
+        },
+        "16": {
+            "file_name": "637cda5734b14.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5734b14.js",
+            "content_type": "application\/javascript"
+        },
+        "17": {
+            "file_name": "637cda5737a5f.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5737a5f.js",
+            "content_type": "application\/javascript"
+        },
+        "18": {
+            "file_name": "637cda573a8fc.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda573a8fc.js",
+            "content_type": "application\/javascript"
+        },
+        "19": {
+            "file_name": "637cda573d914.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda573d914.js",
+            "content_type": "application\/javascript"
+        },
+        "20": {
+            "file_name": "637cda5740e42.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5740e42.js",
+            "content_type": "application\/javascript"
+        },
+        "21": {
+            "file_name": "637cda5743c52.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5743c52.js",
+            "content_type": "application\/javascript"
+        },
+        "22": {
+            "file_name": "637cda5746a3c.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5746a3c.js",
+            "content_type": "application\/javascript"
+        },
+        "23": {
+            "file_name": "637cda57498a0.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57498a0.js",
+            "content_type": "application\/javascript"
+        },
+        "24": {
+            "file_name": "637cda574cc97.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda574cc97.js",
+            "content_type": "application\/javascript"
+        },
+        "25": {
+            "file_name": "637cda5750280.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5750280.js",
+            "content_type": "application\/javascript"
+        },
+        "26": {
+            "file_name": "637cda5752dfd.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5752dfd.js",
+            "content_type": "application\/javascript"
+        },
+        "27": {
+            "file_name": "637cda5755d0e.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5755d0e.js",
+            "content_type": "application\/javascript"
+        },
+        "28": {
+            "file_name": "637cda575851c.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda575851c.js",
+            "content_type": "application\/javascript"
+        },
+        "29": {
+            "file_name": "637cda575bbbe.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda575bbbe.js",
+            "content_type": "application\/javascript"
+        },
+        "30": {
+            "file_name": "637cda575ed2f.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda575ed2f.js",
+            "content_type": "application\/javascript"
+        },
+        "31": {
+            "file_name": "637cda5760e07.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5760e07.js",
+            "content_type": "application\/javascript"
+        },
+        "32": {
+            "file_name": "637cda5764311.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5764311.js",
+            "content_type": "application\/javascript"
+        },
+        "33": {
+            "file_name": "637cda5766806.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5766806.js",
+            "content_type": "application\/javascript"
+        },
+        "34": {
+            "file_name": "637cda576a114.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda576a114.js",
+            "content_type": "application\/javascript"
+        },
+        "35": {
+            "file_name": "637cda576d020.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda576d020.js",
+            "content_type": "application\/javascript"
+        },
+        "36": {
+            "file_name": "637cda576ffd3.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda576ffd3.js",
+            "content_type": "application\/javascript"
+        },
+        "37": {
+            "file_name": "637cda5771f47.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5771f47.js",
+            "content_type": "application\/javascript"
+        },
+        "38": {
+            "file_name": "637cda57754c3.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57754c3.js",
+            "content_type": "application\/javascript"
+        },
+        "39": {
+            "file_name": "637cda57774a1.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57774a1.js",
+            "content_type": "application\/javascript"
+        },
+        "40": {
+            "file_name": "637cda577ade0.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda577ade0.js",
+            "content_type": "application\/javascript"
+        },
+        "41": {
+            "file_name": "637cda577ceb4.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda577ceb4.js",
+            "content_type": "application\/javascript"
+        },
+        "42": {
+            "file_name": "637cda577fff5.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda577fff5.js",
+            "content_type": "application\/javascript"
+        },
+        "43": {
+            "file_name": "637cda5784095.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5784095.js",
+            "content_type": "application\/javascript"
+        },
+        "44": {
+            "file_name": "637cda57878ec.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57878ec.js",
+            "content_type": "application\/javascript"
+        },
+        "45": {
+            "file_name": "637cda5789b41.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5789b41.js",
+            "content_type": "application\/javascript"
+        },
+        "46": {
+            "file_name": "637cda578d27f.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda578d27f.js",
+            "content_type": "application\/javascript"
+        },
+        "47": {
+            "file_name": "637cda57903bc.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda57903bc.js",
+            "content_type": "application\/javascript"
+        },
+        "48": {
+            "file_name": "637cda579361a.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda579361a.js",
+            "content_type": "application\/javascript"
+        },
+        "49": {
+            "file_name": "637cda5796390.js",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/pages\/637cda5796390.js",
+            "content_type": "application\/javascript"
+        },
+        "launch.html": {
+            "file_name": "launch.html",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/launch.html",
+            "content_type": "text\/html"
+        },
+        "50": {
+            "file_name": "login.html",
+            "file_path": "\/app\/_userPublish\/production_62026696e8ff1_release_63dbd23c324a1\/login.html",
+            "content_type": "text\/html"
+        }
+    },
+    "homepage_url": "637cda57099a7.js",
+    "css_url": "63dbd23c324a1.css",
+    "js_url": "63dbd23c324a1.js"
+}
