@@ -1,0 +1,10 @@
+*pyc
+*pot
+*~
+.dir-locals.el
+.idea/
+.projectile
+fabfile.py
+
+/.vscode
+
